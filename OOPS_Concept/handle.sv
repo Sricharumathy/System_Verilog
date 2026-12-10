@@ -1,4 +1,4 @@
-or browse Examples
+
 class Packet;
 
     int count;
