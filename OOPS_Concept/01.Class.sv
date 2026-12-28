@@ -20,4 +20,4 @@ module tb;
     $display("\t light is %0d(ON) and fan is also %0d(ON)",h1.light,h1.fan);
     $display("");
   end:BEGIN_I
-endmodule:check_electricity
+endmodule
