@@ -10,15 +10,14 @@ class home;
 endclass
 
 module tb;
-  home h1;
-   
-  initial begin:BEGIN_I
-    $display("Let's declare handle");
-    $display("Check wheather the object is created or not");
-    if (h1==null)
-      $display("object is empty");
-    else
-      $display("object is not empty");
+    initial begin:BEGIN_I  
+    home h1;   //creating handle  
+    h1=new();   //Creating Object for the Handle  
+    h1.light=1;   // access the properties
+    h1.fan=1;
+    $display("");
+    h1.open_electricity;  //access the method
+    $display("\t light is %0d(ON) and fan is also %0d(ON)",h1.light,h1.fan);
+    $display("");
   end:BEGIN_I
-endmodule
-  
+endmodule:check_electricity
