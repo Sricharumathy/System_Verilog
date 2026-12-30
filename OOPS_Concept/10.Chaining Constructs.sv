@@ -46,18 +46,3 @@ module chain_constructs;
     c.display();
   end
 endmodule
-
-         super.display();
-          $display("b=%0d",b);
-        endfunction
-        
-        module chain_constructs;
-          child c;
-          initial b egin
-            c=new();
-            c.display();
-          end
-        endmodule
-            
-            
-  
